@@ -53,7 +53,7 @@
             crs:SharpenRadius="+1.1"
             crs:SharpenDetail="25"
             crs:SharpenEdgeMasking="0"
-            crs:LuminanceSmoothing="15"
+            crs:LuminanceSmoothing="6"
             crs:ColorNoiseReduction="30"
             crs:GrainAmount="35"
             crs:GrainSize="40"
@@ -63,11 +63,11 @@
             crs:Version="13.1">
          <crs:ToneCurvePV2012>
             <rdf:Seq>
-               <rdf:li>0, 5</rdf:li>
-               <rdf:li>64, 62</rdf:li>
+               <rdf:li>0, 12</rdf:li>
+               <rdf:li>64, 60</rdf:li>
                <rdf:li>128, 128</rdf:li>
-               <rdf:li>192, 194</rdf:li>
-               <rdf:li>255, 250</rdf:li>
+               <rdf:li>192, 196</rdf:li>
+               <rdf:li>255, 242</rdf:li>
             </rdf:Seq>
          </crs:ToneCurvePV2012>
          <crs:ToneCurvePV2012Red>
@@ -80,7 +80,7 @@
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>

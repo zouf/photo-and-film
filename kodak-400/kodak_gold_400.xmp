@@ -30,7 +30,7 @@
             crs:LookAmount="1"
             crs:Saturation="-10"
             crs:Vibrance="+5"
-            crs:ShadowTint="+10"
+            crs:ShadowTint="0"
             crs:RedHue="+4"
             crs:RedSaturation="-5"
             crs:GreenHue="-6"
@@ -80,11 +80,12 @@
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>
-               <rdf:li>0, 0</rdf:li>
+               <rdf:li>0, 6</rdf:li>
+               <rdf:li>128, 126</rdf:li>
                <rdf:li>255, 255</rdf:li>
             </rdf:Seq>
          </crs:ToneCurvePV2012Blue>

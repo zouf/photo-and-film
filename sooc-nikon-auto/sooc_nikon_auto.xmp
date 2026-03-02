@@ -30,22 +30,22 @@
             crs:LookAmount="1"
             crs:Saturation="+10"
             crs:Vibrance="+10"
-            crs:ShadowTint="0"
+            crs:ShadowTint="+2"
             crs:RedHue="0"
             crs:RedSaturation="+5"
-            crs:GreenHue="0"
+            crs:GreenHue="-3"
             crs:GreenSaturation="+5"
             crs:BlueHue="0"
             crs:BlueSaturation="+5"
-            crs:SplitToningShadowHue="0"
-            crs:SplitToningShadowSaturation="0"
+            crs:SplitToningShadowHue="40"
+            crs:SplitToningShadowSaturation="2"
             crs:SplitToningHighlightHue="0"
             crs:SplitToningHighlightSaturation="0"
             crs:SplitToningBalance="0"
-            crs:ParametricShadows="0"
+            crs:ParametricShadows="+8"
             crs:ParametricDarks="0"
             crs:ParametricLights="0"
-            crs:ParametricHighlights="0"
+            crs:ParametricHighlights="-8"
             crs:ParametricShadowSplit="25"
             crs:ParametricMidtoneSplit="50"
             crs:ParametricHighlightSplit="75"
@@ -53,7 +53,7 @@
             crs:SharpenRadius="+1.1"
             crs:SharpenDetail="28"
             crs:SharpenEdgeMasking="0"
-            crs:LuminanceSmoothing="0"
+            crs:LuminanceSmoothing="4"
             crs:ColorNoiseReduction="20"
             crs:GrainAmount="0"
             crs:PostCropVignetteAmount="0"
@@ -75,7 +75,7 @@
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>

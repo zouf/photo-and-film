@@ -30,7 +30,7 @@
             crs:LookAmount="1"
             crs:Saturation="-15"
             crs:Vibrance="+10"
-            crs:ShadowTint="-6"
+            crs:ShadowTint="+2"
             crs:RedHue="+2"
             crs:RedSaturation="-5"
             crs:GreenHue="-4"
@@ -53,7 +53,7 @@
             crs:SharpenRadius="+1.0"
             crs:SharpenDetail="25"
             crs:SharpenEdgeMasking="0"
-            crs:LuminanceSmoothing="15"
+            crs:LuminanceSmoothing="6"
             crs:ColorNoiseReduction="25"
             crs:GrainAmount="25"
             crs:GrainSize="30"
@@ -73,19 +73,20 @@
          <crs:ToneCurvePV2012Red>
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
-               <rdf:li>255, 255</rdf:li>
+               <rdf:li>255, 252</rdf:li>
             </rdf:Seq>
          </crs:ToneCurvePV2012Red>
          <crs:ToneCurvePV2012Green>
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>
-               <rdf:li>0, 0</rdf:li>
-               <rdf:li>255, 255</rdf:li>
+               <rdf:li>0, 8</rdf:li>
+               <rdf:li>128, 126</rdf:li>
+               <rdf:li>255, 252</rdf:li>
             </rdf:Seq>
          </crs:ToneCurvePV2012Blue>
       </rdf:Description>

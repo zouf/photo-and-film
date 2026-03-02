@@ -28,15 +28,15 @@
             crs:ToneCurveName2012="Linear"
             crs:LookName=""
             crs:LookAmount="1"
-            crs:Saturation="-25"
+            crs:Saturation="-15"
             crs:Vibrance="-5"
-            crs:ShadowTint="-10"
+            crs:ShadowTint="0"
             crs:RedHue="0"
             crs:RedSaturation="-10"
             crs:GreenHue="-5"
-            crs:GreenSaturation="-15"
+            crs:GreenSaturation="-10"
             crs:BlueHue="+5"
-            crs:BlueSaturation="-20"
+            crs:BlueSaturation="-12"
             crs:SplitToningShadowHue="220"
             crs:SplitToningShadowSaturation="5"
             crs:SplitToningHighlightHue="40"
@@ -63,7 +63,7 @@
             crs:Version="13.1">
          <crs:ToneCurvePV2012>
             <rdf:Seq>
-               <rdf:li>0, 20</rdf:li>
+               <rdf:li>0, 12</rdf:li>
                <rdf:li>64, 60</rdf:li>
                <rdf:li>128, 128</rdf:li>
                <rdf:li>192, 196</rdf:li>
@@ -80,7 +80,7 @@
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>

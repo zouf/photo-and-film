@@ -60,6 +60,14 @@
             crs:GrainFrequency="50"
             crs:PostCropVignetteAmount="-15"
             crs:ConvertToGrayscale="True"
+            crs:GrayscaleMixerRed="+15"
+            crs:GrayscaleMixerOrange="+10"
+            crs:GrayscaleMixerYellow="+5"
+            crs:GrayscaleMixerGreen="0"
+            crs:GrayscaleMixerAqua="-5"
+            crs:GrayscaleMixerBlue="-10"
+            crs:GrayscaleMixerPurple="-5"
+            crs:GrayscaleMixerMagenta="+5"
             crs:Version="13.1">
          <crs:ToneCurvePV2012>
             <rdf:Seq>
@@ -80,7 +88,7 @@
             <rdf:Seq>
                <rdf:li>0, 0</rdf:li>
                <rdf:li>255, 255</rdf:li>
-            </Seq>
+            </rdf:Seq>
          </crs:ToneCurvePV2012Green>
          <crs:ToneCurvePV2012Blue>
             <rdf:Seq>
